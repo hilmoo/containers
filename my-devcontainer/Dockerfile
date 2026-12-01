@@ -5,7 +5,7 @@ ARG NIX_VERSION=2.35.2
 # renovate: datasource=github-releases depName=jetify-com/devbox
 ARG DEVBOX_VERSION=0.23.0
 # renovate: datasource=github-releases depName=go-task/task
-ARG GO_TASK_VERSION=3.54.0
+ARG GO_TASK_VERSION=3.55.0
 # renovate: datasource=github-releases depName=direnv/direnv
 ARG DIRENV_VERSION=2.38.2
 ARG TARGETARCH
