@@ -1,5 +1,6 @@
 {
   "auto-download-mmdb": { "tag": "latest", "schedule": true },
+  "caddy-cloudflare": { "tag": "version" },
   "caddyl4": { "tag": "version" },
   "my-caddy": { "tag": "version" },
   "my-devcontainer": { "tag": "date", "multiarch": true },
