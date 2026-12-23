@@ -1,5 +1,5 @@
 # renovate: datasource=docker depName=caddy
-ARG CADDY_VERSION=2.11.7
+ARG CADDY_VERSION=2.11.9
 
 # renovate: datasource=github-tags depName=caddy-dns/cloudflare
 ARG CADDY_CLOUDFLARE_VERSION=v0.2.4
